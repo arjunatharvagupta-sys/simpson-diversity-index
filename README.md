@@ -43,3 +43,4 @@ D   = Σ (nᵢ / N)²
 
 - Written as a short Python exercise; it intentionally reads from the terminal rather than taking arguments.
 - Input is validated, so a stray letter or a negative count won't crash it.
+- It began as an eight-line script; this version keeps the same questions and the same math and adds the input checks.
