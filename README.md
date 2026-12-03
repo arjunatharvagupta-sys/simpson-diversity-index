@@ -1,12 +1,12 @@
 # Simpson's Diversity Index
 
-A small command-line calculator for Simpson's diversity index — the standard measure of how evenly individuals are spread across the species in an ecosystem.
+A small Python program that calculates Simpson's diversity index — the standard measure of how evenly individuals are spread across the species in an ecosystem.
 
 You give it a community, it gives you a number between 0 and 1.
 
 ## Run it
 
-No dependencies beyond the Python standard library:
+It's a single script with no dependencies beyond the Python standard library. Run it from a terminal:
 
 ```bash
 python main.py
@@ -41,6 +41,6 @@ D   = Σ (nᵢ / N)²
 
 ## Notes
 
-- Written as a short Python exercise; it intentionally reads from the terminal rather than taking arguments.
+- Written as a short Python exercise; it asks for each number instead of accepting arguments.
 - Input is validated, so a stray letter or a negative count won't crash it.
 - It began as an eight-line script; this version keeps the same questions and the same math and adds the input checks.
