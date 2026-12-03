@@ -24,7 +24,7 @@ How many individuals are there in species 2?
 How many individuals are there in species 3?
 4
 
-Simpson's index (D):        0.3800
+Simpson's index (D):         0.3800
 Simpson's diversity (1 - D): 0.6200
 ```
 
@@ -38,8 +38,6 @@ D   = Σ (nᵢ / N)²
 ```
 
 `D` is the probability that two individuals drawn at random belong to the same species, so `1 - D` is the probability that they belong to different species. A community where one species takes almost everything scores near 0; a perfectly even community approaches `1 - 1/s`.
-
-The script also warns you if the species counts don't add up to the population you declared.
 
 ## Notes
 
